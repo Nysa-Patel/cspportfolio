@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lead Management Workflow</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<div class="container mt-5 mb-5">
+    <a href="index.html" class="btn btn-secondary mb-4">
+        ← Back to Portfolio
+    </a>
+    <h1 class="text-center">Lead Management Workflow</h1>
+
+    <div class="row my-4">
+    <div class="col-md-6 text-center">
+        <img src="workflow.png"
+             class="img-fluid rounded"
+             alt="Lead Management Workflow Screenshot"
+             style="height:350px; width:100%; object-fit:cover;">
+    </div>
+
+    <div class="col-md-6 text-center">
+        <img src="order.png"
+             class="img-fluid rounded"
+             alt="Workflow Database Screenshot"
+             style="height:350px; width:100%; object-fit:cover;">
+    </div>
+</div>
+
+    <h2>Project Summary</h2>
+    <p>
+        The Lead Management Workflow is an automation system designed to help local businesses
+        manage customer leads and inquiries. The workflow automatically creates lead records,
+        stores customer information in a MySQL database, and uses Twilio to communicate with
+        potential customers through SMS messages. The project improves organization and reduces
+        the amount of manual work required to track leads.
+    </p>
+
+    <h2>Problem Solved</h2>
+    <p>
+        Small businesses often struggle to organize and follow up with customer inquiries.
+        This project provides an automated system that tracks leads, stores customer information,
+        and manages communication. By automating these tasks, businesses can respond more
+        efficiently and reduce the risk of losing potential customers.
+    </p>
+
+    <h2>Technical Stack</h2>
+    <ul>
+        <li>n8n Workflow Automation</li>
+        <li>MySQL Database</li>
+        <li>Twilio API</li>
+        <li>API Credentials and Authentication</li>
+        <li>Automation Logic (Loops and Conditional Statements)</li>
+    </ul>
+
+    <h2>Development Process & Challenges</h2>
+    <p>
+        I designed the workflow using n8n and connected multiple services to automate the lead
+        management process. Each lead is created as a card and stored in a MySQL database. A call
+        queue is generated using customer phone numbers, and Twilio sends SMS messages to each
+        lead. One challenge was ensuring that information remained accurate across multiple systems.
+        To solve this, I used unique identifiers and database updates to track each lead and the
+        number of contact attempts. The workflow currently allows up to five contact attempts before
+        updating the database.
+    </p>
+
+    <h2>Skills Gained</h2>
+    <ul>
+        <li>Designed and built automated workflows using n8n.</li>
+        <li>Learned how API keys, client IDs, and credentials are used to connect services.</li>
+        <li>Applied loops and conditional statements within automation workflows.</li>
+        <li>Stored, retrieved, and updated information in a MySQL database.</li>
+        <li>Integrated third-party services using APIs.</li>
+        <li>Improved debugging and troubleshooting skills.</li>
+    </ul>
+
+</div>
+```
+</body>
+</html>

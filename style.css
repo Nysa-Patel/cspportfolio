@@ -1,0 +1,37 @@
+@font-face {
+    font-family: Designer;
+    src: url(DESIGNER.otf)
+}
+canvas {
+  position: fixed; 
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1; /* Keeps it behind other elements */
+  pointer-events: none; /* doesnt move */
+}
+
+
+h1{
+    font-family: Designer;
+    color: white;
+}
+.huge {
+    font-size: 8rem; 
+    font-weight: bold;
+  }
+.banner {
+    background: url("sleek.jpg")
+}
+.portfolio {
+    color: white;
+}
+  .black-border {
+    border: 5px solid black !important;
+  }
+  body {
+    color: white;
+
+  }
+
