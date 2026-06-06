@@ -1,8 +1,4 @@
-//Name: Nysa Patel
-//Class: 1A CIS Intro to Java
-//Program: Vector Lab
-//Date: 05/29/25
-//Extra: Gravity pulls the movers down + when mouse is clicked more movers are added
+
 
 let movers=[];
 let r = 0;
